@@ -1,0 +1,63 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\devah\\OneDrive\\Desktop\\My Projects\\Project 2 Math Game\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B09BB664-30DE-4E7F-91F8-D843A4CFD130}|Project 2 Math Game.vcxproj|C:\\Users\\devah\\OneDrive\\Desktop\\My Projects\\Project 2 Math Game\\Project 2 Math Game.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B09BB664-30DE-4E7F-91F8-D843A4CFD130}|Project 2 Math Game.vcxproj|solutionrelative:Project 2 Math Game.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 22,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{a80febb4-e7e0-4147-b476-21aaf2453969}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Project 2 Math Game.cpp",
+              "DocumentMoniker": "C:\\Users\\devah\\OneDrive\\Desktop\\My Projects\\Project 2 Math Game\\Project 2 Math Game.cpp",
+              "RelativeDocumentMoniker": "Project 2 Math Game.cpp",
+              "ToolTip": "C:\\Users\\devah\\OneDrive\\Desktop\\My Projects\\Project 2 Math Game\\Project 2 Math Game.cpp",
+              "RelativeToolTip": "Project 2 Math Game.cpp",
+              "ViewState": "AgIAAHAAAAAAAAAAAAAUwLAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-07-24T11:34:27.309Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedHeight": 2,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{c6f34f0d-7ae5-4f3a-be61-fe0c21ae9eb8}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
